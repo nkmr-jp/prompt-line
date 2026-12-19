@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.45.1](https://github.com/nkmr-jp/prompt-line/compare/prompt-line-v0.45.0...prompt-line-v0.45.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** resolve Dependabot alerts for tar, cross-spawn, minimatch and glob ([#471](https://github.com/nkmr-jp/prompt-line/issues/471)) ([d8e7743](https://github.com/nkmr-jp/prompt-line/commit/d8e77435f3f0dc894569f1e5cdb4c5dfd3f6600c))
+
+
+### Miscellaneous Chores
+
+* **deps:** bump vite to 6.4.6 for GHSA-p4f5-76q4-ffq7 ([#473](https://github.com/nkmr-jp/prompt-line/issues/473)) ([8f0641a](https://github.com/nkmr-jp/prompt-line/commit/8f0641aef701191fd16dba5045c4bc4903030090))
+
 ## [0.45.0](https://github.com/nkmr-jp/prompt-line/compare/prompt-line-v0.44.0...prompt-line-v0.45.0) (2026-11-28)
 
 
